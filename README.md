@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Yojit 👋
 
-<!--
-**YojitChavhan/YojitChavhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech + MBA Tech (Computer Engineering) student at NMIMS MPSTME. Learning by building — currently working through Python fundamentals and starting to explore AI automation and cybersecurity.
 
-Here are some ideas to get you started:
+What I'm doing right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Learning: Python (Harvard CS50), moving toward APIs and automation tools
+🔍 Exploring: AI agents, workflow automation (n8n), applied cybersecurity
+🎯 Goal: build real, working projects instead of just tutorials — open to contributing to beginner-friendly open source repos to get comfortable with git workflows and reading other people's code
+Currently open to
+
+Good first issues in Python or automation-related repos
+Small collaborative projects where I can learn by doing
+Feedback on code — I'd rather be corrected early than praised for effort
+
+Find me
+📫 Reach out via GitHub issues/PRs — happy to discuss or pair on something
+
+
