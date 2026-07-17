@@ -1,5 +1,5 @@
 
-
+//<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Yojit&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Computer%20Engineering%20%7C%20BTech%20%2B%20MBA%20Tech%20%40%20NMIMS%20Shirpur&descAlignY=60&descSize=16" width="100%"/>
 
 </div>
