@@ -1,13 +1,11 @@
 
-//<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Yojit&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Computer%20Engineering%20%7C%20BTech%20%2B%20MBA%20Tech%20%40%20NMIMS%20Shirpur&descAlignY=60&descSize=16" width="100%"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Yojit&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Computer%20Engineering%20%7C%20BTech%20%2B%20MBA%20Tech%20%40%20NMIMS%20MPSTME&descAlignY=60&descSize=16" width="100%"/>
 
 </div>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=your-github-username&color=1a1a2e&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/your-github-username?style=flat-square&color=1a1a2e&labelColor=16213e)](https://github.com/your-github-username)
 
 </div>
 
@@ -32,55 +30,15 @@ Engineering student learning by building, not just following tutorials. Currentl
 
 </div>
 
-<br>
 
-## Currently
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Learning**
-- Python fundamentals (Harvard CS50)
-- REST APIs and automation workflows
-- Applied cybersecurity basics
-
-</td>
-<td width="50%" valign="top">
-
-**Looking for**
-- Good-first-issue PRs in Python/automation repos
-- Small collaborative projects
-- Direct code review, not just encouragement
-
-</td>
-</tr>
-</table>
-
-<br>
 
 ## GitHub Stats
 
-//<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=default&hide_border=true&title_color=1a1a2e&icon_color=16213e&text_color=333333" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=your-github-username&hide_border=true&background=FFFFFF&stroke=1a1a2e&ring=16213e&fire=1a1a2e&currStreakLabel=1a1a2e" width="48%"/>
-
-</div>
-
-<br>
-
-## Connect
-
 <div align="center">
 
-[![LinkedIn](www.linkedin.com/in/yojit-chavhan-0185a141b)
-
+<img src="https://github-readme-stats.vercel.app/api?username=YojitChavhan&show_icons=true&theme=default&hide_border=true&title_color=1a1a2e&icon_color=16213e&text_color=333333" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YojitChavhan&hide_border=true&background=FFFFFF&stroke=1a1a2e&ring=16213e&fire=1a1a2e&currStreakLabel=1a1a2e" width="48%"/>
 
 </div>
 
-<br>
 
-<div align="center">
-<sub>This README updates as projects actually ship — not before.</sub>
-</div>
