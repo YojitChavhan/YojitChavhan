@@ -74,7 +74,7 @@ Engineering student learning by building, not just following tutorials. Currentl
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a2e?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
+[![LinkedIn](www.linkedin.com/in/yojit-chavhan-0185a141b)
 [![Email](https://img.shields.io/badge/Email-1a1a2e?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 </div>
